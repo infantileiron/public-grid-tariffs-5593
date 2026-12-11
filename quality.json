@@ -77,7 +77,19 @@
         "tests/test_releases.py::ReleaseTests.test_publish_compare_and_swap_and_noop_generation",
         "tests/test_releases.py::ReleaseTests.test_rollback_preserves_current_withdrawals_and_record_values",
         "tests/test_releases.py::ReleaseTests.test_publication_checksum_detects_storage_divergence",
-        "tests/test_releases.py::ReleaseTests.test_republication_indexes_the_mutated_document_only_for_new_release"
+        "tests/test_releases.py::ReleaseTests.test_republication_indexes_the_mutated_document_only_for_new_release",
+        "tests/test_rehearsal.py::RehearsalTests.test_strong_tier_receipt_matches_original_seats",
+        "tests/test_rehearsal.py::RehearsalTests.test_weak_tier_receipt_matches_original_seats",
+        "tests/test_rehearsal.py::RehearsalTests.test_receipt_is_identical_whoever_signs",
+        "tests/test_rehearsal.py::RehearsalTests.test_receipt_tallies_match_live_seat_queries",
+        "tests/test_rehearsal.py::RehearsalTests.test_receipt_release_switches_the_live_version",
+        "tests/test_rehearsal.py::RehearsalTests.test_south_only_reprice_keeps_receipt_releasable",
+        "tests/test_rehearsal.py::RehearsalTests.test_tracking_update_invalidates_receipt_and_keeps_old_version",
+        "tests/test_rehearsal.py::RehearsalTests.test_successful_release_retry_does_not_publish_twice",
+        "tests/test_rehearsal.py::RehearsalTests.test_rehearsal_rejects_malformed_sheets",
+        "tests/test_rehearsal.py::RehearsalTests.test_receipt_release_rejects_tampering",
+        "tests/test_rehearsal.py::RehearsalTests.test_rehearsal_and_release_permissions",
+        "tests/test_rehearsal.py::RehearsalTests.test_concurrent_rehearsal_p95_within_budget"
       ]
     },
     {

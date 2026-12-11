@@ -11,10 +11,10 @@
 | POST | /v1/feedback | impression_id、item_id、event |
 | GET | /v1/deltas | after、ceiling、limit，游标页只含变更元数据 |
 | GET | /v1/releases | 版本、策略摘要和草稿状态 |
-| POST | /v1/preview | revision、可选 examples 数组 |
+| POST | /v1/preview | revision、可选 examples 数组；换版预演：candidates、selected、tickets，返回可放行的回执 |
 | POST | /v1/ingest | 一个或多个具备 id 和单调 sequence 的 events |
 | POST | /v1/stage | policy 对象 |
-| POST | /v1/publish | revision、expected_generation、可选校验字段 |
+| POST | /v1/publish | revision、expected_generation、可选校验字段；或 receipt 回执直接放行 |
 | POST | /v1/rollback | expected_generation、target_generation |
 | POST | /v1/operate | command、payload、expected_generation |
 | GET | /v1/audit | after |

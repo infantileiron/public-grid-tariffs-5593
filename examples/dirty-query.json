@@ -1,0 +1,11 @@
+{
+  "text": "取暖季",
+  "zone": "north",
+  "meter": "smart",
+  "usage": "home",
+  "day": "2026-12-09",
+  "kwh": [
+    80,
+    55
+  ]
+}

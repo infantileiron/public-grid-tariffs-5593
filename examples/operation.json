@@ -1,0 +1,10 @@
+{
+  "command": "withdraw_rate",
+  "expected_generation": 1,
+  "payload": {
+    "rate": "RATE-W1",
+    "revision": 4,
+    "day": "2026-12-09",
+    "notice": "停投函 19-N"
+  }
+}
